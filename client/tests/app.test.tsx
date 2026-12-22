@@ -43,6 +43,7 @@ describe('the chat', () => {
   });
 
   test('sends a message, shows it and empties the box', async () => {
+    fake.usersInRoom = 2;
     const user = await openRoom();
     await user.type(messageBox(), 'Hello Ama{Enter}');
     expect(await screen.findByText('Hello Ama')).toBeTruthy();
@@ -58,7 +59,7 @@ describe('the chat', () => {
 
   test('says when the other person joins', async () => {
     await openRoom();
-    act(() => fake.emit('on-alice-join'));
+    act(() => fake.someoneJoins());
     expect(screen.getByText('Peer joined. Communication is encrypted.')).toBeTruthy();
   });
 });
