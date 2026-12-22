@@ -28,6 +28,9 @@ npm test                # the backend and SDK tests
 npm run dev             # the app at http://localhost:5173, its server at port 3001
 ```
 
+When the server starts it prints a long `MONGO DB ERROR! Using in-memory DB`. That is fine: it
+means there is no database, and your rooms disappear when you stop the server.
+
 To chat with yourself, open the invite link in a second browser window.
 
 Open the task on Mergio and do the tasks one at a time.
