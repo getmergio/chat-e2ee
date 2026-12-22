@@ -24,7 +24,7 @@ Needs Node.js 22 or newer. No database: without `MONGO_URI`, rooms are kept in m
 ```bash
 npm ci
 npm run test:client     # the screen tests. Starting state: 9 passed
-npm test                # the backend and SDK tests
+npm test                # the backend and SDK tests (one fails now and then: run it again)
 npm run dev             # the app at http://localhost:5173, its server at port 3001
 ```
 

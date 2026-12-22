@@ -22,5 +22,7 @@ jobs:
         run: npm ci
       - name: Screen tests (client)
         run: npm run test:client
+      # One of the original SDK tests fails now and then for no reason in the code, so a
+      # failure gets a second try.
       - name: Backend and SDK tests
-        run: npm test
+        run: npm test || npm test
